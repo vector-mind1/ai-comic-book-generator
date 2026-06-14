@@ -1,0 +1,29 @@
+Comic Book Generator
+
+Screen 1
+- Create New Project
+- My Projects
+
+Screen 2
+- Project Name
+- Story Idea
+- Character Description
+- Setting
+- Book Title
+- Author Name
+- Cover Description
+- Acknowledgements
+- Number of Pages
+
+Book Format
+- Size
+- Bleed
+- Publishing Target
+- Orientation
+- Reading Direction
+
+Future Features
+- AI Outline Generation
+- AI Comic Generation
+- Image Editing
+- PDF Export

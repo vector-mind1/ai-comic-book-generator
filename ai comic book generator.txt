@@ -1,0 +1,29 @@
+Create New Project
+
+Project Name: __________
+
+Story Idea:
+____________________
+
+Character Description:
+____________________
+
+Setting:
+____________________
+
+Book Title:
+____________________
+
+Author Name:
+____________________
+
+Cover Description:
+____________________
+
+Acknowledgements:
+____________________
+
+Number of Pages:
+[10] [20] [30] [50]
+
+[Generate Comic Book]
